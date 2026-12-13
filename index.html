@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+  body {
+    background: radial-gradient(circle at top, #073043 0%, #02181f 60%, #01090d 100%);
+    color: #e8fffa; min-height: 100vh; padding: 20px;
+  }
+  .container { max-width: 750px; margin: 0 auto; }
+  .nav {
+    display: flex; justify-content: space-between; align-items: center;
+    background: rgba(0,255,200,0.07); border: 1px solid rgba(0,255,200,0.25);
+    padding: 12px 20px; border-radius: 50px; margin-bottom: 30px;
+  }
+  .logo { font-weight: 900; color: #00ffcc; } .logo span { color: white; }
+  .nav a { color: #b8fff0; text-decoration: none; font-size: 13px; margin-left: 15px; font-weight: 600; }
+  .hero {
+    text-align: center; background: linear-gradient(180deg, rgba(0,255,200,0.12), rgba(0,0,0,0.2));
+    border: 1px solid rgba(0,255,200,0.3); border-radius: 30px; padding: 45px 25px;
+    box-shadow: 0 0 60px rgba(0,255,200,0.15); margin-bottom: 25px;
+  }
+  .avatar {
+    width: 95px; height: 95px; margin: 0 auto 18px;
+    background: linear-gradient(135deg, #00ffcc, #007a5e); border-radius: 50%;
+    display: flex; justify-content: center; align-items: center; font-size: 45px; box-shadow: 0 0 30px #00ffcc;
+  }
+  .hero h1 { font-size: 38px; } .hero h1 span { color: #00ffcc; text-shadow: 0 0 20px #00ffcc; }
+  .hero p { color: #b8fff0; margin-top: 12px; line-height: 1.6; }
+  h2 { font-size: 22px; margin: 30px 0 15px; color: #00ffcc; }
+  .card { background: rgba(255,255,255,0.05); border: 1px solid rgba(0,255,200,0.2); border-radius: 20px; padding: 22px; margin-bottom: 15px; }
+  .card p { color: #c2d8d3; font-size: 14px; line-height: 1.6; }
+  .skills { display: flex; flex-direction: column; gap: 12px; list-style: none; }
+  .skills li {
+    background: rgba(0,255,200,0.08); border: 1px solid rgba(0,255,200,0.25);
+    border-left: 5px solid #00ffcc; padding: 16px 18px; border-radius: 15px; font-weight: 700;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .skills li small { color: #8ee8d5; font-weight: 400; font-size: 12px; }
+  .btn {
+    display: inline-block; margin-top: 20px; background: #00ffcc; color: #02181f;
+    padding: 13px 30px; border-radius: 50px; text-decoration: none; font-weight: 900;
+    box-shadow: 0 0 25px rgba(0,255,200,0.5);
+  }
+  /* CONTACT SECTION */
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .contact-box {
+    background: rgba(0,255,200,0.08); border: 1px solid rgba(0,255,200,0.25);
+    border-radius: 18px; padding: 18px; text-align: center; text-decoration: none; color: white;
+    display: block;
+  }
+  .contact-box:hover { background: rgba(0,255,200,0.18); transform: translateY(-3px); }
+  .contact-box span { font-size: 28px; display: block; margin-bottom: 8px; }
+  .contact-box b { display: block; font-size: 15px; }
+  .contact-box small { color: #8ee8d5; font-size: 12px; }
+  .email-box { grid-column: span 2; }
+  .footer { text-align: center; color: #5f8a80; font-size: 12px; margin: 35px 0 10px; }
+  @media(max-width: 500px){ .contact-grid{ grid-template-columns: 1fr; } .email-box{ grid-column: span 1; } }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="nav">
+    <div class="logo">MY<span>PORTFOLIO</span></div>
+    <div><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+  </div>
+
+  <div class="hero" id="about">
+    <div class="avatar">👋</div>
+    <h1>About <span>Myself</span></h1>
+    <p>Hi! I'm a creative and passionate person who loves building communities, creating cool projects, and growing brands online. I enjoy learning new things and turning ideas into reality.</p>
+    <a href="#skills" class="btn">View My Skills ↓</a>
+  </div>
+
+  <h2 id="skills">✨ My Skills</h2>
+  <ul class="skills">
+    <li>🛡️ Discord Mod <small>Managing servers & communities</small></li>
+    <li>💻 Developer <small>Building websites & projects</small></li>
+    <li>📈 Marketer <small>Growing brands & reaching people</small></li>
+  </ul>
+
+  <h2>🚀 My Projects</h2>
+  <div class="card">
+    <h3>Minecraft Client</h3>
+    <p>A simple client for minecraft which you can use to enhance your gameplay.</p>
+  </div>
+
+  <!-- CONTACT SECTION START -->
+  <h2 id="contact">📩 Contact Me</h2>
+  <p style="color:#c2d8d3; font-size:14px; margin-bottom:15px;">Want to work with me? Reach me here:</p>
+
+  <div class="contact-grid">
+    <a class="contact-box" href="PASTE YOUR DISCORD LINK HERE" target="_blank">
+      <span>💬</span><b>Discord</b><small>Click to add me</small>
+    </a>
+    <a class="contact-box" href="PASTE YOUR INSTAGRAM LINK HERE" target="_blank">
+      <span>📸</span><b>Instagram</b><small>Click to follow</small>
+    </a>
+    <a class="contact-box" href="PASTE YOUR GITHUB LINK HERE" target="_blank">
+      <span>🐙</span><b>GitHub</b><small>See my code</small>
+    </a>
+    <a class="contact-box" href="PASTE YOUR YOUTUBE LINK HERE" target="_blank">
+      <span>▶️</span><b>YouTube</b><small>Watch my videos</small>
+    </a>
+    <a class="contact-box email-box" href="mailto:YOUR-EMAIL@gmail.com">
+      <span>📧</span><b>YOUR-EMAIL@gmail.com</b><small>Click to send email</small>
+    </a>
+  </div>
+  <!-- CONTACT SECTION END -->
+
+  <div class="footer">Made with 💚 in Midnight Teal • © 2026 My Portfolio</div>
+
+</div>
+</body>
+</html>
